@@ -1,0 +1,4 @@
+# server-manager MCP server dependencies (Python 3.10+)
+mcp>=1.26,<2
+asyncssh>=2.24,<3
+cryptography

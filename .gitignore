@@ -1,0 +1,16 @@
+# Local-only: personal ops docs and workspace state
+AGENTS.md
+.zcode/
+
+# Local live-test scripts (contain personal server details; not part of the public repo)
+plugins/server-manager/tests/live_check.py
+plugins/server-manager/tests/tasks_check.py
+plugins/server-manager/tests/verify_global.py
+
+# Secrets / local env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc

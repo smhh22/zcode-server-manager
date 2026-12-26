@@ -1,0 +1,7 @@
+{
+  "name": "server-manager",
+  "version": "0.3.1",
+  "description": "Credential vault + SSH broker MCP: agents run commands, move files, and administer servers without ever seeing a secret; destructive commands are gated by user confirmation and everything is audited",
+  "author": { "name": "smhh22" },
+  "skills": "./skills"
+}

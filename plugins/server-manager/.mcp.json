@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "server-manager": {
+      "type": "stdio",
+      "command": "/bin/sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/run.sh"],
+      "cwd": "${CLAUDE_PROJECT_DIR}",
+      "env": {
+        "SM_PLUGIN_DATA": "${CLAUDE_PLUGIN_DATA}",
+        "SM_PROJECT_DIR": "${CLAUDE_PROJECT_DIR}"
+      },
+      "timeoutMs": 120000
+    }
+  }
+}

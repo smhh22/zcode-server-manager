@@ -1,0 +1,15 @@
+{
+  "name": "zcode-server-manager",
+  "plugins": [
+    {
+      "name": "server-manager",
+      "source": "./plugins/server-manager",
+      "version": "0.3.1",
+      "description": "Credential vault + SSH broker MCP: agents run commands, move files, and administer servers without ever seeing a secret; destructive commands are gated by user confirmation and everything is audited",
+      "displayName": "Server Manager",
+      "description_i18n": {
+        "zh-CN": "加密凭证保险库 + SSH 代理 MCP：代理执行命令与文件操作而无需接触机密，危险命令需用户确认"
+      }
+    }
+  ]
+}
